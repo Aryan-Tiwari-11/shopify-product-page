@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Classic Cotton T-Shirt | Global Trend</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>Global Trend Store</h1>
+  </header>
+
+  <main class="product-container">
+
+    <!-- Gallery Section -->
+    <section class="gallery">
+      <div class="main-img-wrapper">
+        <img id="main-image" src="assets/product1.jpg" alt="Classic Cotton T-Shirt" class="main-img"/>
+      </div>
+      <div class="thumbnails" id="thumbnail-container">
+        <img src="assets/product1.jpg" class="thumb active" alt="thumb1"/>
+        <img src="assets/product2.jpg" class="thumb" alt="thumb2"/>
+        <img src="assets/product3.jpg" class="thumb" alt="thumb3"/>
+        <img src="assets/product4.jpg" class="thumb" alt="thumb4"/>
+        <img src="assets/product5.jpg" class="thumb" alt="thumb5"/>
+      </div>
+    </section>
+
+    <!-- Product Details -->
+    <section class="details">
+      <h2>Classic Cotton T-Shirt</h2>
+      <p class="price">₹899 <span class="old-price">₹1299</span></p>
+      <p class="rating">⭐ 4.7/5 (210 reviews)</p>
+
+      <!-- Color Variants -->
+      <div class="variants">
+        <p>Colors:</p>
+        <div class="color-swatches">
+          <span class="swatch" data-color="red" style="background:red;"></span>
+          <span class="swatch" data-color="blue" style="background:blue;"></span>
+          <span class="swatch" data-color="green" style="background:green;"></span>
+        </div>
+      </div>
+
+      <!-- Size Variants -->
+      <div class="size-section">
+        <p>Size:</p>
+        <select id="sizeSelect">
+          <option>S</option>
+          <option>M</option>
+          <option>L</option>
+          <option>XL</option>
+        </select>
+        <button id="sizeChartBtn" class="btn small">Size Chart</button>
+      </div>
+
+      <!-- Buttons -->
+      <div class="btn-group">
+        <button class="btn primary add-cart">🛒 Add to Cart</button>
+        <button id="compareBtn" class="btn secondary">🎨 Compare Colours</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pair Well With Carousel -->
+  <section class="pair-well">
+    <h3>Pair Well With</h3>
+    <div class="carousel">
+      <div class="pair-card"><img src="assets/product2.jpg"/><p>Denim Jeans</p><span>₹1499</span><button>Add</button></div>
+      <div class="pair-card"><img src="assets/product3.jpg"/><p>Sneakers</p><span>₹2499</span><button>Add</button></div>
+      <div class="pair-card"><img src="assets/product4.jpg"/><p>Leather Jacket</p><span>₹3999</span><button>Add</button></div>
+      <div class="pair-card"><img src="assets/product5.jpg"/><p>Cap</p><span>₹499</span><button>Add</button></div>
+    </div>
+  </section>
+
+  <!-- Product Bundle -->
+  <section class="bundle">
+    <h3>Buy These Together</h3>
+    <div class="bundle-products">
+      <div class="bundle-item">
+        <img src="assets/product2.jpg" alt="Denim Jeans"/>
+        <p>Denim Jeans</p>
+        <span>₹1499</span>
+      </div>
+      <div class="bundle-item">
+        <img src="assets/product3.jpg" alt="Sneakers"/>
+        <p>Sneakers</p>
+        <span>₹2499</span>
+      </div>
+    </div>
+    <p class="total">Total: ₹3998</p>
+    <button class="btn primary">Add Bundle to Cart</button>
+  </section>
+
+  <!-- Tabs -->
+  <section class="tabs">
+    <div class="tab-buttons">
+      <button class="tab-btn active" data-tab="desc">Description</button>
+      <button class="tab-btn" data-tab="info">Product Info</button>
+      <button class="tab-btn" data-tab="ship">Shipping</button>
+    </div>
+    <div class="tab-content active" id="desc">
+      <p>
+Premium quality materials for long-lasting durability<br>
+Expertly designed for optimal comfort<br>
+Versatile style that complements any outfit<br>
+Easy care and maintenance</p>
+    </div>
+    <div class="tab-content" id="info">
+      <p>Material: 100% Premium Cotton<br>Fit: Regular Fit<br>Care: Machine wash cold, tumble dry low<br>Origin: Made in USA<br> Dimensions: Standard sizing<br>Warranty: 1 year manufacturer warranty</p>
+    </div>
+    <div class="tab-content" id="ship">
+      <p>Free shipping across India. Delivery: 3–5 business days.</p>
+    </div>
+  </section>
+
+  <!-- Related Products -->
+  <section class="related">
+    <h3>Related Products</h3>
+    <div class="related-grid">
+      <div class="card"><img src="assets/product6.jpg"/><p>Denim Jeans</p><span>₹1199</span></div>
+      <div class="card"><img src="assets/product7.jpg"/><p>Sneakers</p><span>₹2399</span></div>
+      <div class="card"><img src="assets/product8.jpg"/><p>Leather Jacket</p><span>₹2799</span></div>
+      <div class="card"><img src="assets/product9.jpg"/><p>Cap</p><span>₹399</span></div>
+    </div>
+  </section>
+
+  <!-- Modals -->
+  <div id="sizeModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h4>Size Chart</h4>
+      <table>
+        <tr><th>Size</th><th>Chest</th><th>Length</th></tr>
+        <tr><td>S</td><td>36"</td><td>25"</td></tr>
+        <tr><td>M</td><td>38"</td><td>26"</td></tr>
+        <tr><td>L</td><td>40"</td><td>27"</td></tr>
+        <tr><td>XL</td><td>42"</td><td>28"</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div id="compareModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h4>Compare Colours</h4>
+      <div class="compare-swatches">
+        <span style="background:red;"></span>
+        <span style="background:blue;"></span>
+        <span style="background:green;"></span>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 Global Trend Store | Designed by Aryan Tiwari</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
